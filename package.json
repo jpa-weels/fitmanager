@@ -1,0 +1,21 @@
+{
+  "name": "treinomanager",
+  "version": "1.0.0",
+  "description": "TreinoManager",
+  "license": "ISC",
+  "author": "Jean Andrade",
+  "type": "commonjs",
+  "types": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsx build src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.13",
+    "eslint": "^9.39.2",
+    "prettier": "^3.8.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
